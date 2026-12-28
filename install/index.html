@@ -17,9 +17,9 @@
 <meta property="og:image" content="https://scp1357.github.io/ukids/share.png">
 <link rel="icon" type="image/png" href="../favicon.png?v=2">
 <link rel="apple-touch-icon" href="../icon-180.png?v=2">
-<link rel="manifest" href="../manifest.webmanifest?v=3">
+<link rel="manifest" href="../manifest.webmanifest?v=4">
 <meta name="theme-color" content="#9FD9FF">
-<meta name="apple-mobile-web-app-title" content="유치부">
+<meta name="apple-mobile-web-app-title" content="하늘영광교회 유치부">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <script>
@@ -86,10 +86,10 @@
     if (IOS) return '<ol>'
       + '<li><span>' + (IOS_OTHER ? '주소창 옆 ' : '화면 아래 가운데(아이패드는 위 오른쪽) ') + '<span class="k">' + SHARE + '공유</span> 버튼을 눌러요.' + (IOS_OTHER ? '' : ' 안 보이면 화면을 살짝 아래로 내려 주세요.') + '</span></li>'
       + '<li><span>메뉴를 위로 올려서 <span class="k">' + PLUS + '홈 화면에 추가</span>를 눌러요.</span></li>'
-      + '<li><span>오른쪽 위 <span class="k">추가</span>를 누르면 끝! 홈 화면에 <b>‘유치부’</b> 아이콘이 생겨요.</span></li></ol>';
+      + '<li><span>오른쪽 위 <span class="k">추가</span>를 누르면 끝! 홈 화면에 <b>‘하늘영광교회 유치부’</b> 아이콘이 생겨요.</span></li></ol>';
     if (ANDROID) return '<ol><li><span>' + (/SamsungBrowser/i.test(UA) ? '아래쪽 <span class="k">≡</span> 메뉴 → <span class="k">현재 페이지 추가</span> → <span class="k">홈 화면</span>을 눌러요.' : '오른쪽 위 <span class="k">⋮</span> 메뉴 → <span class="k">홈 화면에 추가</span> 또는 <span class="k">앱 설치</span>를 눌러요.') + '</span></li>'
-      + '<li><span><span class="k">설치</span> 또는 <span class="k">추가</span>를 누르면 홈 화면에 <b>‘유치부’</b> 아이콘이 생겨요.</span></li></ol>'
-      + '<p class="note">이미 설치했다면 홈 화면이나 앱 목록에서 ‘유치부’를 찾아 주세요.</p>';
+      + '<li><span><span class="k">설치</span> 또는 <span class="k">추가</span>를 누르면 홈 화면에 <b>‘하늘영광교회 유치부’</b> 아이콘이 생겨요.</span></li></ol>'
+      + '<p class="note">이미 설치했다면 홈 화면이나 앱 목록에서 ‘하늘영광교회 유치부’를 찾아 주세요.</p>';
     return '<ol><li><span>주소창 오른쪽의 <span class="k">설치</span> 아이콘이나 브라우저 메뉴 → <span class="k">앱 설치</span>를 눌러요.</span></li><li><span>휴대폰에서는 이 주소를 열어 주세요.</span></li></ol>' + COPY;
   }
   function render() {
@@ -106,7 +106,7 @@
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredPrompt = e; render(); });
   window.addEventListener('appinstalled', function () {
     deferredPrompt = null;
-    box.innerHTML = '<p class="lead">🎉 홈 화면에 <b>‘유치부’</b> 앱을 추가했어요!<br>이제 아이콘을 눌러 바로 열 수 있어요.</p><a class="btn" href="../">앱 열기</a>';
+    box.innerHTML = '<p class="lead">🎉 홈 화면에 <b>‘하늘영광교회 유치부’</b> 앱을 추가했어요!<br>이제 아이콘을 눌러 바로 열 수 있어요.</p><a class="btn" href="../">앱 열기</a>';
   });
   box.addEventListener('click', function (e) {
     var t = e.target;
