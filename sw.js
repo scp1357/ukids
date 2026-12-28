@@ -1,8 +1,8 @@
 /* 하늘영광교회 유치부 · 입구 페이지 서비스 워커
    휴대폰에 ‘홈 화면에 추가(앱 설치)’를 할 수 있게 해 주고, 입구 화면과 아이콘을 기억해 둬요.
    내용(웹앱)은 늘 인터넷에서 새로 불러와요. 이 파일을 고치면 CACHE 이름의 숫자를 하나 올려 주세요. */
-const CACHE = 'ukids-v1';
-const SHELL = ['./', './index.html', './manifest.webmanifest?v=3', './icon-192.png?v=2', './icon-512.png?v=2', './icon-180.png?v=2', './favicon.png?v=2'];
+const CACHE = 'ukids-v2';
+const SHELL = ['./', './index.html', './manifest.webmanifest?v=4', './icon-192.png?v=2', './icon-512.png?v=2', './icon-180.png?v=2', './favicon.png?v=2'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting()));
 });
